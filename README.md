@@ -1,7 +1,7 @@
 # Lab2web
 # Nama : Muhamad Ghilbram Zyaulhaq
 # Kelas : TI.24.A1
-1. Membuat file dokumen HTMl
+1. Membuat file dokumen HTML
    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c9ed6790-6770-4926-bcb7-24940fa1b814" />
 2. Mendeklarisasikan CSS
    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/9887d64d-e2e1-4bd1-b547-05522046294b" />
