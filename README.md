@@ -5,7 +5,7 @@
 1. Membuat file dokumen HTML
    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c9ed6790-6770-4926-bcb7-24940fa1b814" />
    
-2. Mendeklarisasikan CSS
+2. Mendeklarisasikan CSS internal
    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/9887d64d-e2e1-4bd1-b547-05522046294b" />
 
 3. Menambahkan inline CSS
